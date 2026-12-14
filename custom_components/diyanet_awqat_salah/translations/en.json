@@ -1,0 +1,130 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Diyanet Awqat Salah account",
+        "description": "Sign in with the account you received from Diyanet for the Awqat Salah API (https://awqatsalah.diyanet.gov.tr).",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "country": {
+        "title": "Country",
+        "data": {
+          "country_id": "Country"
+        }
+      },
+      "state": {
+        "title": "State / province",
+        "data": {
+          "state_id": "State / province"
+        }
+      },
+      "city": {
+        "title": "City / district",
+        "data": {
+          "city_id": "City / district"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The Awqat Salah API rejected the stored credentials.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password.",
+      "cannot_connect": "Could not connect to the Awqat Salah API.",
+      "quota_exceeded": "The API request quota is exhausted. Try again later.",
+      "api_error": "The API returned an unexpected answer. See the log for details."
+    },
+    "abort": {
+      "already_configured": "This city is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Notifications",
+        "data": {
+          "notify_services": "Notification services",
+          "notify_entities": "Notification entities",
+          "notify_prayers": "Notify for",
+          "notify_at_time": "Notify when the prayer time starts",
+          "reminder_minutes": "Reminder before the prayer time"
+        },
+        "data_description": {
+          "notify_services": "For example notify.mobile_app_your_phone or notify.persistent_notification.",
+          "notify_entities": "Entities of the notify domain; they receive the message through notify.send_message.",
+          "reminder_minutes": "Minutes before the prayer time. 0 disables the reminder."
+        }
+      }
+    }
+  },
+  "selector": {
+    "prayer": {
+      "options": {
+        "fajr": "Fajr",
+        "sunrise": "Sunrise",
+        "dhuhr": "Dhuhr",
+        "asr": "Asr",
+        "maghrib": "Maghrib",
+        "isha": "Isha"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fajr": {
+        "name": "Fajr"
+      },
+      "sunrise": {
+        "name": "Sunrise"
+      },
+      "dhuhr": {
+        "name": "Dhuhr"
+      },
+      "asr": {
+        "name": "Asr"
+      },
+      "maghrib": {
+        "name": "Maghrib"
+      },
+      "isha": {
+        "name": "Isha"
+      },
+      "next_prayer": {
+        "name": "Next prayer",
+        "state": {
+          "fajr": "Fajr",
+          "sunrise": "Sunrise",
+          "dhuhr": "Dhuhr",
+          "asr": "Asr",
+          "maghrib": "Maghrib",
+          "isha": "Isha"
+        }
+      },
+      "next_prayer_time": {
+        "name": "Next prayer time"
+      },
+      "hijri_date": {
+        "name": "Hijri date"
+      }
+    },
+    "calendar": {
+      "calendar": {
+        "name": "Prayer times"
+      }
+    },
+    "button": {
+      "test_notification": {
+        "name": "Send test notification"
+      }
+    }
+  }
+}

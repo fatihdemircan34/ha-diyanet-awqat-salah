@@ -1,0 +1,130 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Diyanet Awqat Salah hesabı",
+        "description": "Awqat Salah API için Diyanet'ten aldığınız hesapla giriş yapın (https://awqatsalah.diyanet.gov.tr).",
+        "data": {
+          "email": "E-posta",
+          "password": "Şifre"
+        }
+      },
+      "country": {
+        "title": "Ülke",
+        "data": {
+          "country_id": "Ülke"
+        }
+      },
+      "state": {
+        "title": "İl / eyalet",
+        "data": {
+          "state_id": "İl / eyalet"
+        }
+      },
+      "city": {
+        "title": "İlçe / şehir",
+        "data": {
+          "city_id": "İlçe / şehir"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Yeniden giriş yapın",
+        "description": "Awqat Salah API kayıtlı giriş bilgilerini reddetti.",
+        "data": {
+          "email": "E-posta",
+          "password": "Şifre"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-posta adresi veya şifre hatalı.",
+      "cannot_connect": "Awqat Salah API'ye bağlanılamadı.",
+      "quota_exceeded": "API istek kotası doldu. Daha sonra tekrar deneyin.",
+      "api_error": "API beklenmeyen bir yanıt döndürdü. Ayrıntılar için günlüğe bakın."
+    },
+    "abort": {
+      "already_configured": "Bu şehir zaten eklenmiş.",
+      "reauth_successful": "Yeniden giriş başarılı."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bildirimler",
+        "data": {
+          "notify_services": "Bildirim servisleri",
+          "notify_entities": "Bildirim varlıkları",
+          "notify_prayers": "Bildirim gönderilecek vakitler",
+          "notify_at_time": "Vakit girdiğinde bildir",
+          "reminder_minutes": "Vakitten önce hatırlat"
+        },
+        "data_description": {
+          "notify_services": "Örneğin notify.mobile_app_telefonunuz veya notify.persistent_notification.",
+          "notify_entities": "notify alanındaki varlıklar; mesaj notify.send_message ile gönderilir.",
+          "reminder_minutes": "Vakitten kaç dakika önce. 0 hatırlatmayı kapatır."
+        }
+      }
+    }
+  },
+  "selector": {
+    "prayer": {
+      "options": {
+        "fajr": "İmsak",
+        "sunrise": "Güneş",
+        "dhuhr": "Öğle",
+        "asr": "İkindi",
+        "maghrib": "Akşam",
+        "isha": "Yatsı"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fajr": {
+        "name": "İmsak"
+      },
+      "sunrise": {
+        "name": "Güneş"
+      },
+      "dhuhr": {
+        "name": "Öğle"
+      },
+      "asr": {
+        "name": "İkindi"
+      },
+      "maghrib": {
+        "name": "Akşam"
+      },
+      "isha": {
+        "name": "Yatsı"
+      },
+      "next_prayer": {
+        "name": "Sıradaki vakit",
+        "state": {
+          "fajr": "İmsak",
+          "sunrise": "Güneş",
+          "dhuhr": "Öğle",
+          "asr": "İkindi",
+          "maghrib": "Akşam",
+          "isha": "Yatsı"
+        }
+      },
+      "next_prayer_time": {
+        "name": "Sıradaki vakit saati"
+      },
+      "hijri_date": {
+        "name": "Hicri tarih"
+      }
+    },
+    "calendar": {
+      "calendar": {
+        "name": "Namaz vakitleri"
+      }
+    },
+    "button": {
+      "test_notification": {
+        "name": "Test bildirimi gönder"
+      }
+    }
+  }
+}
